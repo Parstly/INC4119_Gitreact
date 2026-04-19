@@ -4,7 +4,7 @@ import doraImage from "../assets/dora.jpg";
 const ProfileCard = () => {
   return (
     <div className="profile">
-      <img src={doraImage} alt="프로필" />
+      <img src={doraImage} alt="Profile" />
       <div className="profile-info">
         <h3>이름</h3>
         <p>안녕하세요! 저는 React를 좋아하는 개발자입니다.</p>

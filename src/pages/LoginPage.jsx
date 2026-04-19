@@ -10,16 +10,16 @@ const LoginPage = ({ onLogin }) => {
     if (onLogin(username, password)) {
       setError('');
     } else {
-      setError('아이디 또는 비밀번호가 올바르지 않습니다.');
+      setError('Invalid username or password');
     }
   };
 
   return (
     <div className="login-container">
-      <h2>로그인</h2>
+      <h2>Log In</h2>
       <form onSubmit={handleSubmit}>
         <div>
-          <label>아이디:</label>
+          <label>Username:</label>
           <input
             type="text"
             value={username}
@@ -27,7 +27,7 @@ const LoginPage = ({ onLogin }) => {
           />
         </div>
         <div>
-          <label>비밀번호:</label>
+          <label>Password:</label>
           <input
             type="password"
             value={password}
@@ -35,7 +35,7 @@ const LoginPage = ({ onLogin }) => {
           />
         </div>
         {error && <p className="error">{error}</p>}
-        <button type="submit">로그인</button>
+        <button type="submit">Log In</button>
       </form>
     </div>
   );
