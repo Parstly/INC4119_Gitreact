@@ -1,13 +1,13 @@
 import React from "react";
-import doraImage from "../assets/dora.jpg";
+import doraImage from "../assets/41435D61-9524-4480-ABE8-028FC9EB646D.png";
 
 const ProfileCard = () => {
   return (
     <div className="profile">
       <img src={doraImage} alt="Profile" />
       <div className="profile-info">
-        <h3>이름</h3>
-        <p>안녕하세요! 저는 React를 좋아하는 개발자입니다.</p>
+        <h3>Preston Quade</h3>
+        <p>Hello! I am a university student studying computer science.</p>
       </div>
     </div>
   );

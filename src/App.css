@@ -117,6 +117,9 @@
 
 .profile img {
   border-radius: 50%;
+  width: 400px;
+  height: 450px;
+  object-fit: cover;
 }
 
 .skills ul {
